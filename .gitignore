@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Streamlit
+.streamlit/
+
+# Project specific
+temp_uploads/
+outputs/
+logs/
+*.txt
+!README.md
+!requirements.txt
+
+# OS
+.DS_Store
+Thumbs.db
